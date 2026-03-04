@@ -2,7 +2,7 @@
 
 AI-powered audience sentiment analysis for any movie — enter an IMDb ID, get instant insights.
 
-**Live Demo:** _[Add your Vercel URL here after deployment]_
+🚀 **Live Demo:** https://movie-insight-inky.vercel.app/
 
 ---
 
