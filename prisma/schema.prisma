@@ -1,0 +1,15 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Movie {
+  id        String   @id          // IMDb ID
+  data      String               // JSON blob of movie details
+  insight   String?              // JSON blob of AI insight
+  createdAt DateTime @default(now())
+}
